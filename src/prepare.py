@@ -11,5 +11,5 @@ if __name__ == "__main__":
     os.makedirs(args.out_dir, exist_ok=True)
     iris = load_iris(as_frame=True)
     df = pd.concat([iris.data, iris.target.rename("target")], axis=1)
-    df.to_csv(os.path.join(args.out_dir, "iris.csv"), index=False)
-    print("Saved iris.csv in", args.out_dir)
+    df.to_csv(os.path.join(args.out_dir, "zameen.csv"), index=False)
+    print("Saved zameen.csv in", args.out_dir)
